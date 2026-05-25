@@ -1,0 +1,49 @@
+# =============================================================================
+# Credentials & secrets — NEVER commit
+# =============================================================================
+.env
+.env.*
+*.env
+.envrc
+secrets.json
+credentials.json
+credentials.yaml
+*.secret
+*.pem
+*.key
+
+# =============================================================================
+# Local run output — may contain real CrowdStrike host / vuln data (PII)
+# =============================================================================
+results.json
+output.json
+*.out.json
+cs_*.json
+crowdstrike_*.json
+
+# =============================================================================
+# Runner binaries — download fresh from upstream repo per OS
+# https://github.com/ZafranSecurity/zafran-custom-integrations-public
+# =============================================================================
+starlark-runner
+starlark-runner-mac
+starlark-runner-linux
+starlark-runner-win.exe
+
+# =============================================================================
+# Personal / internal documents — not part of the deliverable
+# =============================================================================
+PROJEKAT-OBJASNJEN.md
+OBJASNJENJE.md
+
+# =============================================================================
+# Editor & OS
+# =============================================================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+*~
+~$*
